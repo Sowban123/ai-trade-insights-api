@@ -26,6 +26,8 @@ The API will:
 You can directly save the response as a `.md` file.
 
 ---
+<img width="1051" height="1153" alt="image" src="https://github.com/user-attachments/assets/d4932064-ac4b-4bec-9db9-164c66d8b1a8" />
+
 
 ## ⚙️ Tech Stack
 
